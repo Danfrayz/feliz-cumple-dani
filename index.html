@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Feliz cumple, Dani</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Permanent+Marker&display=swap" rel="stylesheet">
+<style>
+/* VOICE: un amigo escribiendo a mano, medio en joda, medio en serio
+   IDEA: hoja de cuaderno cuadriculado con polaroids pegadas con cinta
+   PICTURE: abanico de polaroids arriba, sobre con premio, álbum
+   COLOUR+TYPE: tinta azul de birome, marcador rojo, cinta amarilla; Permanent Marker + Caveat
+   LAYOUT: una columna de cuaderno, centrada, que se apila en el celu */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf7,#141a2d);--grid:light-dark(rgba(50,100,200,.12),rgba(150,180,255,.07));--ink:light-dark(#1c357f,#e4e9ff);--soft:light-dark(#4b5f9e,#a9b6e6);--red:light-dark(#de3128,#ff6d60);--tape:light-dark(rgba(255,212,70,.72),rgba(255,212,70,.5));--card:light-dark(#ffffff,#1f2640);--line:light-dark(rgba(60,120,210,.22),rgba(150,180,255,.14));--sh:light-dark(rgba(20,30,70,.2),rgba(0,0,0,.55))}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;color:var(--ink);font:500 23px/1.35 'Caveat','Comic Sans MS',cursive;overflow-x:clip;background-color:var(--bg);background-image:linear-gradient(var(--grid) 1px,transparent 1px),linear-gradient(90deg,var(--grid) 1px,transparent 1px);background-size:28px 28px}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px)}
+h1,h2{font-family:'Permanent Marker','Caveat',cursive;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+h2{font-size:clamp(32px,5vw,50px);text-align:center;margin-bottom:28px}
+.pol{margin:0;background:var(--card);padding:10px 10px 0;box-shadow:0 10px 24px -8px var(--sh),0 2px 4px var(--sh);position:relative}
+.pol img{display:block;width:100%;height:auto;background:var(--grid)}
+.pol figcaption{text-align:center;padding:8px 6px 12px;font-size:22px;line-height:1.15}
+.tape::before{content:"";position:absolute;top:-13px;left:50%;width:92px;height:26px;margin-left:-46px;background:var(--tape);transform:rotate(-4deg);z-index:2}
+.pol[data-zoom]{cursor:zoom-in}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.hero{text-align:center;padding-bottom:clamp(20px,3vw,40px)}
+.from{margin:0 0 10px;font-size:26px;color:var(--soft)}
+.hero h1{font-size:clamp(54px,11vw,124px);color:var(--ink)}
+.hero h1 .nm{color:var(--red);position:relative;display:inline-block}
+.scrib{display:block;width:min(520px,80%);height:28px;margin:6px auto 0}
+.sub{font-size:clamp(24px,3vw,30px);max-width:30ch;margin:14px auto 0}
+.fan{display:flex;justify-content:center;align-items:flex-start;margin:clamp(30px,5vw,56px) auto 0;padding-inline:2vw}
+.fan .pol{width:clamp(104px,29vw,290px);margin-inline:-1.6vw}
+.fan .pol img{aspect-ratio:3/4;object-fit:cover}
+.fan .pol.wide{width:clamp(130px,34vw,360px)}.fan .pol.wide img{aspect-ratio:auto}
+.fan .pol:nth-child(1){transform:rotate(-7deg) translateY(18px)}
+.fan .pol:nth-child(2){transform:rotate(2deg);z-index:2}
+.fan .pol:nth-child(3){transform:rotate(6deg) translateY(26px)}
+@media(max-width:600px){.fan .pol figcaption{font-size:16px;padding:6px 2px 8px}.fan .pol{padding:6px 6px 0}.tape::before{width:60px;margin-left:-30px;height:20px;top:-10px}}
+</style>
+<header class="band hero">
+  <p class="from">de: Fabri &nbsp;→&nbsp; para: Daniel Segovia</p>
+  <h1>¡Feliz cumple, <span class="nm">Dani!</span></h1>
+  <svg class="scrib" viewBox="0 0 520 28" preserveAspectRatio="none" aria-hidden="true"><path d="M6 18 C 90 6, 170 24, 260 14 S 430 6, 514 16" fill="none" stroke="var(--red)" stroke-width="5" stroke-linecap="round"/><path d="M40 24 C 160 16, 300 26, 470 20" fill="none" stroke="var(--red)" stroke-width="3" stroke-linecap="round" opacity=".6"/></svg>
+  <p class="sub">amigo tenes 19, pushing 20 y re unc, a empezar a laburar ya</p>
+  <div class="fan">
+    <figure class="pol tape" data-zoom><img src="foto-03.jpg" alt="Cuatro amigos posando en la estatua Alma Mater de Columbia" width="1050" height="1400"><figcaption>fotito en alma mater con los perros.</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-06.jpg" alt="Tres amigos con lentes de sol en las escaleras rojas de Times Square" width="1050" height="1400"><figcaption>Aguante times square y SPORTS.</figcaption></figure>
+    <figure class="pol tape wide" data-zoom><img src="foto-15.jpg" alt="Selfie en una fiesta con luces verdes y violetas" width="1400" height="1050"><figcaption>lpm no sacan una buena foto en las farras. Aguante este grupito les amo.</figcaption></figure>
+  </div>
+</header>
+
+<style>
+.note{max-width:680px;margin:0 auto;background-color:var(--card);background-image:repeating-linear-gradient(transparent 0 33px,var(--line) 33px 34px);background-position:0 18px;padding:34px 28px 34px 70px;line-height:34px;font-size:25px;transform:rotate(-.7deg);box-shadow:0 14px 30px -12px var(--sh);position:relative}
+.note::after{content:"";position:absolute;top:0;bottom:0;left:50px;width:2px;background:var(--red);opacity:.45}
+.note p{margin:0 0 34px}
+.note .hi{font-size:32px;font-weight:700}
+.note .sig{text-align:right;font-weight:700;font-size:30px;margin:0;color:var(--red)}
+.note strong{font-weight:700;background:linear-gradient(transparent 55%,var(--tape) 55%)}
+@media(max-width:600px){.note{padding:30px 16px 30px 40px;font-size:23px}.note::after{left:26px}}
+</style>
+<section class="band">
+  <div class="note tape">
+    <p>Feliz cumple mi bro, te quiero mucho, gracias por ser mi primer hermanito y gracias por ayudarme siempre en todo, la verdad que sos mi modelo a seguir porque siempre sos un crack y ejemplo de persona. Te felicito siempre por las cosas que estas logrando, y aunque no siempre tal vez lo recuerdes, estas en la mejor ciudad del mundo haciendo las cosas mas increibles, imaginate hasta donde llegaste. Te quiero agradecer porque me ayudaste a mi como tambien a todo tu entorno, y o sea, realmente siempre lo haces pero gracias por no haber perdido la fuerza nunca ni tampoco esa disciplina que tenes con tus clases y con tus responsabilidades. Disculpame por siempre bromear demasiado o hacer tantas macanadas pero es que soy medio pelotudo xdd, pero gracias por estar tan cuerdo al lado de el grupito de locos que tenemos JAJJAJ. Mira amigo, no me quiero poner muy sentimental porque ya me conoces, pero te amo de verdad como si fueras parte de mi familia y como si me hubiese criado contigo. Espero que hoy pases bien y que realmente tu vida cada dia comience a mejorar aun mas. Soy privilegiado de tenerte como amigo y espero que siempre sonrias asi como en estas fotos.</p>
+    <p>Te quiero mucho hermanito.</p>
+    <p class="sig">-Fabri</p>
+  </div>
+</section>
+
+<style>
+.premio h2{max-width:20ch;margin-inline:auto}
+.premio h2 em{font-style:normal;color:var(--red)}
+.stage{display:grid;width:min(330px,80vw);margin:10px auto 0;position:relative}
+.stage>*{grid-area:1/1}
+.win{opacity:0;transform:scale(.6) rotate(-14deg) translateY(40px);transition:opacity .5s .55s,transform .7s .55s cubic-bezier(.2,1.4,.4,1);pointer-events:none}
+.win img{aspect-ratio:3/4;object-fit:cover}
+.win figcaption{font-size:28px;font-weight:700}
+.stage.open .win{opacity:1;transform:rotate(-3deg);pointer-events:auto}
+.env{align-self:center;width:100%;aspect-ratio:4/3;border:0;border-radius:6px;background:var(--red);position:relative;cursor:pointer;box-shadow:0 14px 30px -10px var(--sh);perspective:600px;color:#fff;font:inherit;z-index:3}
+.env:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+.flap{position:absolute;inset:0 0 auto 0;height:58%;background:color-mix(in srgb,var(--red) 72%,#000);clip-path:polygon(0 0,100% 0,50% 100%);transform-origin:top;transition:transform .5s;border-radius:6px 6px 0 0}
+.seal{position:absolute;left:50%;top:58%;width:54px;height:54px;margin:-27px 0 0 -27px;border-radius:50%;background:var(--tape);color:#7a4b00;display:grid;place-items:center;font:28px 'Permanent Marker',cursive;transition:opacity .2s}
+.lbl{position:absolute;left:0;right:0;bottom:14px;font:22px 'Permanent Marker',cursive}
+.stage.open .flap{transform:rotateX(180deg)}
+.stage.open .seal{opacity:0}
+.stage.open .env{animation:drop .5s .4s forwards;pointer-events:none}
+@keyframes drop{to{transform:translateY(80px) rotate(4deg);opacity:0;visibility:hidden}}
+.extra{text-align:center;max-width:32ch;margin:26px auto 0;font-size:25px}
+.cf{position:absolute;top:30%;width:10px;height:14px;z-index:4;pointer-events:none;animation:fall 1.8s ease-in forwards}
+@keyframes fall{from{transform:translate(0,0) rotate(0)}to{transform:translate(var(--x),420px) rotate(560deg);opacity:0}}
+</style>
+<section class="band premio">
+  <h2>Y el premio al colega que se vio <em>todas</em> las putas peliculas existentes es para:</h2>
+  <div class="stage" id="stage">
+    <figure class="pol tape win" data-zoom><img src="foto-17.jpg" alt="El ganador con un sombrero de cuero gigante en una tienda de ropa usada" width="1050" height="1400"><figcaption>este churro</figcaption></figure>
+    <button class="env" id="env" type="button"><span class="flap"></span><span class="seal">D</span><span class="lbl">abrir el sobre</span></button>
+  </div>
+  <p class="extra" id="extra" hidden>y ese outfit de virgo momo?</p>
+</section>
+
+<style>
+.cases{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:clamp(36px,5vw,64px);max-width:860px;margin:0 auto}
+.case{display:grid;gap:14px;justify-items:center}
+.case .pol{width:min(320px,100%)}
+.case:nth-child(1) .pol{transform:rotate(-2.5deg)}
+.case:nth-child(2) .pol{transform:rotate(2deg)}
+.case .why{max-width:28ch;text-align:center;margin:0;font-size:25px}
+.case .why b{color:var(--red);font-family:'Permanent Marker',cursive;font-weight:400;font-size:22px;display:block}
+</style>
+<section class="band">
+  <h2>gracias boliviano por ser tan crack</h2>
+  <div class="cases">
+    <div class="case">
+      <figure class="pol tape" data-zoom><img src="foto-11.jpg" alt="Cartel que dice MISSING con una foto, pegado en un ascensor de Columbia" width="1050" height="1400" loading="lazy"><figcaption>MISSING… you so much.</figcaption></figure>
+    </div>
+    <div class="case">
+      <figure class="pol tape" data-zoom><img src="foto-12.jpg" alt="Meme con la bandera de Bolivia y el texto Vamos Bolivia" width="908" height="1400" loading="lazy"><figcaption>Vamos Bolivia.</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<style>
+.hint{text-align:center;margin:-16px 0 30px;color:var(--soft);font-size:21px}
+.grid{columns:3 240px;column-gap:30px;max-width:1120px;margin:0 auto}
+.grid .pol{break-inside:avoid;margin:0 0 34px;display:block}
+.grid .pol:nth-child(3n+1){transform:rotate(-1.8deg)}
+.grid .pol:nth-child(3n+2){transform:rotate(1.4deg)}
+.grid .pol:nth-child(3n){transform:rotate(-.6deg)}
+@media(max-width:600px){.grid{columns:2;column-gap:14px}.grid .pol{padding:6px 6px 0;margin-bottom:22px}.grid .pol figcaption{font-size:17px;padding:6px 2px 9px}}
+</style>
+<section class="band">
+  <h2>Albumsito con los friends (los kps)</h2>
+  <p class="hint">(tocá una foto para verla grande)</p>
+  <div class="grid">
+    <figure class="pol tape" data-zoom><img src="foto-01.jpg" alt="Foto grupal de noche frente a Amity Hall" width="1400" height="1050" loading="lazy"><figcaption>epic foto</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-02.jpg" alt="Segunda foto grupal frente a Amity Hall, con caras raras" width="1400" height="1050" loading="lazy"><figcaption>por que esta foto esta otra vez, que coño xd</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-04.jpg" alt="Cuatro amigos en la estatua Alma Mater, otra pose" width="1400" height="1050" loading="lazy"><figcaption>los perros otv</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-05.jpg" alt="Selfie de cuatro amigos con lentes de sol en Chinatown" width="1400" height="788" loading="lazy"><figcaption>y esos lentes de virgo momo?</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-08.jpg" alt="Cena afuera con hamburguesa, sándwiches y un pepinillo" width="1050" height="1400" loading="lazy"><figcaption>top cena comamos otra.</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-09.jpg" alt="Selfie de tres amigos en la misma cena" width="1400" height="1050" loading="lazy"><figcaption>que god hamburguesa, por fin Olivia dejo el pepinillo tambien</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-10.jpg" alt="Selfie de dos amigos en Grand Central" width="1400" height="1050" loading="lazy"><figcaption>este paraguayo y este boliviano andan sueltos, escondan a sus novias.</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-14.jpg" alt="Cuatro amigos disfrazados en la estación 116 St" width="1400" height="1050" loading="lazy"><figcaption>el mejor gruPETE.</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-16.jpg" alt="Un piloto de motocross, un astronauta y una momia en el andén del metro" width="1400" height="1050" loading="lazy"><figcaption>aguante halloween</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-13.jpg" alt="Selfie borrosa de noche con disfraces de Halloween" width="788" height="1400" loading="lazy"><figcaption>malarda la fiesta pero nuestros disfraces aura</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-07.jpg" alt="Selfie en el metro con la lengua afuera y amigos sonriendo" width="1050" height="1400" loading="lazy"><figcaption>xdd perdon futbol</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-18.jpg" alt="Cuatro amigos disfrazados de noche, uno con la cara pintada de tigre" width="1400" height="1050" loading="lazy"><figcaption>Yoav drogado, martin white, khabib y sasuke suicida.</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-19.jpg" alt="Dos amigos con el pulgar arriba en una biblioteca" width="788" height="1400" loading="lazy"><figcaption>while they out partying btw.</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-20.jpg" alt="Tres amigos comiendo dumplings" width="1400" height="1050" loading="lazy"><figcaption>chisme con dumplings</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-21.jpg" alt="Selfie de cuatro amigos en un muelle frente a un lago" width="1400" height="1050" loading="lazy"><figcaption>god viaje, hagamos otro</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-22.jpg" alt="Foto en un parque de diversiones en un día de lluvia" width="1050" height="1400" loading="lazy"><figcaption>CUTIE PATOOTIE</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-23.jpg" alt="Tres amigos de espaldas mirando el atardecer sentados en un muelle" width="787" height="1400" loading="lazy"><figcaption>al otro lado del mar esta la libertad</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-24.jpg" alt="Foto de pie frente a una casa con árboles y una bandera" width="1050" height="1400" loading="lazy"><figcaption>Gunther, te volviste republicano</figcaption></figure>
+    <figure class="pol tape" data-zoom><img src="foto-25.jpg" alt="Selfie de cuatro amigos en la playa" width="1400" height="1050" loading="lazy"><figcaption>casi nos ahogamos pero dio gusto tomar sol.</figcaption></figure>
+    <figure class="pol" data-zoom><img src="foto-26.jpg" alt="Tres amigos parados en el agua en la orilla de la playa" width="1050" height="1400" loading="lazy"><figcaption>quien para un 3pa3, nosotros ponemos dorm.</figcaption></figure>
+  </div>
+</section>
+
+<style>
+.wish{max-width:620px;margin:0 auto;list-style:none;padding:0;font-size:26px}
+.wish li{display:flex;gap:14px;align-items:flex-start;padding:8px 0;border-bottom:1px dashed var(--line)}
+.wish li::before{content:"";flex:none;width:22px;height:22px;margin-top:8px;border:2.5px solid var(--ink);border-radius:4px 6px 3px 5px;transform:rotate(-4deg);background:linear-gradient(135deg,transparent 42%,var(--red) 42% 56%,transparent 56%)}
+.end{text-align:center;padding-bottom:clamp(48px,7vw,90px)}
+.end h2{font-size:clamp(40px,7vw,76px);margin-bottom:10px}
+.end .big{font-size:clamp(28px,4vw,36px);margin:0}
+.end .ps{max-width:34ch;margin:30px auto 0;color:var(--soft);font-size:22px}
+</style>
+<section class="band">
+  <h2>Lo que te deseo para este año</h2>
+  <ul class="wish">
+    <li>encontrar una peli que no hayas visto.</li>
+    <li>que seas feliz</li>
+    <li>que encuentres una death note</li>
+    <li>que termines death note</li>
+    <li>que veamos otro anime</li>
+    <li>que no tengas mas clases a la madrugada (8 am).</li>
+    <li>que farreemos mas y menos essays</li>
+    <li>que nos corte un brasileño y nos haga un buen fade</li>
+    <li>que encuentres el amor y que yo sea el padrino.</li>
+  </ul>
+</section>
+
+<footer class="band end">
+  <h2>Te quiero mucho hermanito.</h2>
+  <p class="big">Feliz cumple, te desea Fabri.</p>
+  <p class="ps">Pd: si llegaste hasta aca me debes un shot de Amity.</p>
+</footer>
+
+<style>
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,920px);color:var(--ink);overflow:visible}
+dialog::backdrop{background:rgba(8,12,28,.86)}
+.lbf{margin:0;background:var(--card);padding:12px 12px 0;box-shadow:0 20px 50px rgba(0,0,0,.5)}
+.lbf img{display:block;max-width:100%;max-height:72vh;width:auto;height:auto;margin:auto}
+.lbf figcaption{text-align:center;padding:10px 8px 14px;font-size:26px}
+.lbbar{display:flex;justify-content:center;align-items:center;gap:14px;margin-top:14px;color:#fff;font-size:22px}
+.lbbar button{min-width:48px;min-height:48px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;font:26px/1 'Permanent Marker',cursive;cursor:pointer}
+.lbbar button:focus-visible{outline:3px solid var(--tape);outline-offset:3px}
+</style>
+<dialog id="lb" aria-label="Foto ampliada">
+  <figure class="lbf"><img id="lbImg" alt=""><figcaption id="lbCap"></figcaption></figure>
+  <div class="lbbar"><button type="button" id="lbPrev" aria-label="Foto anterior">‹</button><span id="lbCount"></span><button type="button" id="lbNext" aria-label="Foto siguiente">›</button><button type="button" id="lbClose" aria-label="Cerrar">×</button></div>
+</dialog>
+
+<script>
+{
+  const stage = document.getElementById('stage');
+  const env = document.getElementById('env');
+  const extra = document.getElementById('extra');
+  const lb = document.getElementById('lb');
+  const lbImg = document.getElementById('lbImg');
+  const lbCap = document.getElementById('lbCap');
+  const lbCount = document.getElementById('lbCount');
+  const calm = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let list = [], cur = 0;
+
+  const usable = () => [...document.querySelectorAll('.pol[data-zoom]')]
+    .filter(f => !f.classList.contains('win') || stage.classList.contains('open'));
+
+  const show = i => {
+    cur = (i + list.length) % list.length;
+    const f = list[cur], im = f.querySelector('img');
+    lbImg.src = im.src; lbImg.alt = im.alt;
+    lbCap.textContent = f.querySelector('figcaption').textContent;
+    lbCount.textContent = (cur + 1) + ' / ' + list.length;
+  };
+
+  const open = f => {
+    list = usable();
+    const i = list.indexOf(f);
+    if (i < 0) return;
+    show(i);
+    if (!lb.open) { try { lb.showModal(); } catch (e) { lb.setAttribute('open', ''); } }
+  };
+
+  document.querySelectorAll('.pol[data-zoom]').forEach(f => {
+    f.tabIndex = f.classList.contains('win') ? -1 : 0;
+    f.setAttribute('role', 'button');
+    f.addEventListener('click', () => open(f));
+    f.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(f); } });
+  });
+
+  document.getElementById('lbPrev').addEventListener('click', () => show(cur - 1));
+  document.getElementById('lbNext').addEventListener('click', () => show(cur + 1));
+  document.getElementById('lbClose').addEventListener('click', () => lb.close ? lb.close() : lb.removeAttribute('open'));
+  lb.addEventListener('click', e => { if (e.target === lb) lb.close(); });
+  lb.addEventListener('keydown', e => {
+    if (e.key === 'ArrowLeft') show(cur - 1);
+    if (e.key === 'ArrowRight') show(cur + 1);
+  });
+
+  const confetti = () => {
+    if (calm) return;
+    const colors = ['#de3128', '#ffd446', '#2b55c9', '#3fbf7f'];
+    for (let i = 0; i < 44; i++) {
+      const c = document.createElement('span');
+      c.className = 'cf';
+      c.style.left = (Math.random() * 100) + '%';
+      c.style.background = colors[i % colors.length];
+      c.style.animationDelay = (0.55 + Math.random() * 0.4) + 's';
+      c.style.setProperty('--x', (Math.random() * 160 - 80) + 'px');
+      stage.append(c);
+      setTimeout(() => c.remove(), 3200);
+    }
+  };
+
+  env.addEventListener('click', () => {
+    stage.classList.add('open');
+    env.disabled = true;
+    env.setAttribute('aria-hidden', 'true');
+    extra.hidden = false;
+    stage.querySelector('.win').tabIndex = 0;
+    confetti();
+  });
+}
+</script>
+</body>
+</html>
